@@ -39,75 +39,35 @@ You can get a maximum of 5 points after completing this Chapter. More detailed e
 
 # RESTful API description
 ## Overview
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-
-Describe the API you are going to implement. Also describe the larger imaginary architecture that would exist around that API - while you do not need to implement these other components, they will be helpful in imagining context for your API. Your API will be a component that stores, and offers an interface to, some important data in the larger ecosystem. Think about a larger system, and then take out one key piece to examine - this will be your API.
-
-Describe the API briefly and comment what is the main functionality that it exposes. Focus in the API not in any specific application that is using this API. Take into account that in the end, a WEB API is an encapsulated functionality as well as the interface to access that functionality. Remember that your API is just one part of a larger machine. It does not need to do everything. There will be other components in the system to do those things. This course focuses on creating a small API in detail - thinking too big from the start will drown you in work later. 
-
-A really short version of an overview for the RESTful Web API could be: 
-
-<em>“The discussion forum Web API offers different functionalities to structure non-real-time conversations among the people of a group about topics they are interested in certain topic. Messages are grouped in Threads, that at the same time are grouped in Topics. The messages are accessible to anyone, but posts can only be created by providing credentials of a registered user [...] This API could exist as part of an online learning environment system where it is responsible for offering discussion forum features that can be included in other components of the learning environment. For example, a programming task (managed by a different component) can include its own discussion board managed by the discussion forum API[...]“</em>
-
-</bloquote>
-
-</details>
-
----
-
-:pencil2: *Write your description here*
+We are going to implement a restaurant management API namely "Hunger Me". Basically our API will manage a part of functionalities related to a hotel eco system. This will offer functionalities such as Table reservation, Oder placing, Inventory management, User management(employee), Customer management and Menu management. The main parties that will interact with our API will be the customer and the Employee (Admin). We are hoping to use token-based authentication in our API by using JWT tokens. We are also hoping to integrate a payment gateway to our API to ease the payment process for the customer.
 
 ---
 
 
 ## Main concepts and relations
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-<strong>Define</strong> the <strong>main concepts</strong> and describe the <strong>relations</strong> among them textually. Roughly, a concept is a real-world entity that is expected to be of interest to users or other services. This section will be a guideline for choosing your resources to implement in Deadline 3. Students should remember that some of the concepts might not be a resource by themselves, but just a part of it (resource property). In this section, students should not describe the RESTful resources, but identify which are the main ideas of the API. Do not forget to include the relations among the concepts.
-
-A description of the main concepts for the Forum API could be: 
-
-<em>"The API permits users send messages. The forum contains a list of categories and a list of users. Each category specifies a name, a description and a thread. A thread is [...]The forum may contain 0 or more categories… Each category may have 0 or more threads… Users can write and read messages to a forum thread. A user has a profile, basic information, activity information (stores, for instance, all the messages sent by a user, the messages marked as favorites). [...]The user history contains information of the last 30 messages sent by the user.[…]"</em>
-
-Include a diagram which shows the relations among concepts.
-
-This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it. 
-
-
-</bloquote>
-
-</details>
-
----
 
 Customers have the option to place an order selecting one or more items available on the menu. After placing the order, they are allowed to reserve a table in the restaurant as well. Then, the order details and table reservation details are sent to Chef and Cashier respectively. Also, the customer can place orders through the Cashier. The Chef can alert the Cashier as orders are fulfilled and able to access and update the raw material inventory. As the inventory get updated, the menu options available to customers are updated accordingly.
 
 ---
 
 ## API uses
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
 
-<bloquote>
-Describe at least two clients or services that could use your Web API. You must explain here what is the functionality provided by the client/service, and how it uses the Web API to implement this functionality. 
-</bloquote>
+Our API hungerMe design and implements to use all kind of restaurants. It facilitates all functionalities which requires to manage restaurant. There are two main users/ clients who benefit from the API. The customers of the restaurant and the employees in the restaurant. Basically, the customers can make reservations for tables according to the availability and they can place orders via this API. On the other hand, restaurant employees can see the reservations, orders made by customers and as well as we have provided functionality to manage their own requirements like inventory and HR.
+### Customers:
+* Create Account – (View/ Remove/Edit) Account
+* Make table reservations - (Create/View/Remove/Edit) reservations
+* Place orders - (Create/View/Remove/Edit) orders
+* Menus – View Menu
 
-</details>
+### Restaurant employees:
+* Reservation – (create/View/Cancel) reservations
+* Orders – (create/View/Cancel) orders
+* Inventory - (Add/View/Remove/Edit) Inventory
+* Menu – (Add/View/Remove/Edit) Menu
+* Employee management - (Add/View/Remove/Edit) Employees
 
 ---
 
-:pencil2: *Write your text here*
 
 
 
