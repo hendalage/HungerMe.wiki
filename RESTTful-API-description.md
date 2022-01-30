@@ -10,6 +10,7 @@ We are going to implement a restaurant management API namely "Hunger Me". Basica
 ## Main concepts and relations
 
 Customers have the option to place an order selecting one or more items available on the menu. After placing the order, they are allowed to reserve a table in the restaurant as well. Then, the order details and table reservation details are sent to Chef and Cashier respectively. Also, the customer can place orders through the Cashier. The Chef can alert the Cashier as orders are fulfilled and able to access and update the raw material inventory. As the inventory get updated, the menu options available to customers are updated accordingly.
+(Diagram added to the Uploads folder)
 
 ---
 
