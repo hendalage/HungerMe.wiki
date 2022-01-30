@@ -35,23 +35,23 @@ Our API hungerMe design and implements to use all kind of restaurants. It facili
 
 
 ## Related work
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
 
-<bloquote>
+Related Work
 Find at least one API that resembles the functionality provided by yours. Explain in detail the functionality provided by the API. Classify the API according to its type (RPC, CRUD REST, pure REST, hypermedia driven ...) justifying your selection. Provide at least one example client that uses this API.
-
 The purpose of this task is to get more familiar with what an API is. This will be helpful in describing your own API. Therefore, it is recommended to do this section after you have decided the topic of your project but before writing your API description.
-</bloquote>
 
-</details>
+FOODKIT API (https://www.foodkit.io/restaurant-api-developers) is an API developed for managing online orders of a restaurant. The API offers wide range of functionalities including, but not limited to, online ordering, order delivering, marketing/promotions, loyalty rewards and payments. Some key resources are mentioned below.
 
----
+|**API Resource** | **Endpoint** | **Type** | **Description** |
+|:--------------: |:------------:|:--------:|:---------------:|
+|Orders | Track order | GET | This will provide the current status of an order, as well as timestamps for each status transition
+|	| Store an order | POST | This will store a confirmed order with detailed information (delivery method, address, telephone number etc.)
+|	| Retrieve a quotation | POST | This will retrieve details of a stored order
+|Menu	| Menu content | GET | Retrieves the up-to-date representation of the menu
+|	| Timestamped menu link | GET | This will provide a URL to the most up-to-date version of the menu and the timestamp since the last update
+|	| Inventory closures | GET | This allows listing hidden or out-of-stock inventory items for a specific restaurant branch
 
-
-
-:pencil2: *Write your text here*
+According to the documentation of the API, it conforms to the constraints of a pure REST architecture such as, being made up of clients, servers and resources with requests managed through HTTP and being stateless (https://docs.foodkit.dev/).
+The FOODKIT API has been adopted by several clients including Nando’s (https://www.nandos.com/), Taster (https://www.taster.com/) to name a few.
 
 ---
