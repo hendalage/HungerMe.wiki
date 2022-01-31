@@ -2,7 +2,7 @@
 
 # RESTful API description
 ## Overview
-We are going to implement a restaurant management API namely "Hunger Me". Basically our API will manage a part of functionalities related to a hotel eco system. This will offer functionalities such as Table reservation, Oder placing, Inventory management, User management(employee), Customer management and Menu management. The main parties that will interact with our API will be the customer and the Employee (Admin). We are hoping to use token-based authentication in our API by using JWT tokens. We are also hoping to integrate a payment gateway to our API to ease the payment process for the customer.
+We are going to implement a restaurant management API namely "Hunger Me". Basically our API will manage a part of functionalities related to a hotel/restaurant eco system. This will offer functionalities such as Table reservation, Oder placing, Inventory management, User management(employee), Customer management and Menu management. The main parties that will interact with our API will be the customer and the Employee (Admin). We are hoping to use token-based authentication in our API by using JWT tokens. We are also hoping to integrate a payment gateway to our API to ease the payment process for the customer.
 
 ---
 
