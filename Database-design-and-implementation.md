@@ -51,10 +51,14 @@ You can get a maximum of 9 points after completing this section. More detailed e
 ## Database design
 
 <bloquote>
+
 * Employee model contain all the details of employees. It composed of the columns Id, resturant_id, name, nic, salary, contact_no and the status where Id is the primary key.
 * Inventory model contain all the details of Inventories. It composed of the columns id, resturant_id, name, description, qty, created_at and the cloumn updated_at where id the primary key.
 * Resturant model contains all the details regarding the resturants. It composed of id, name, address, contact_no, created_at and updated_at columns where id is the primary key.
 * Menu model contains all the details regarding menus. It composed of id, name, description, resturant_id, status, created_at, upadted_at clumns where id is the primary key
+* Reservation model contains all the details regarding reservations. It composed of id, user_id, description, resturant_id, date, from_time, to_time, created_at columns where id is the primary key
+* User model contains all the details regarding userss. It composed of id, name, email, contact_no, password, address, type columns where id is the primary key
+
 
 <br/>
 You can use the table skeleton provided below
