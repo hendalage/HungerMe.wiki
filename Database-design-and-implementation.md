@@ -30,7 +30,7 @@ In this section you must implement:
 </ol>
 </details>
 
-![DB diagram](https://github.com/hendalage/HungerMe/blob/dev/uploads/diagram.jpeg)
+
 ---
 
 <details>
@@ -70,16 +70,22 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+* Employee model contain all the details of employees. It composed of the columns Id, resturant_id, name, nic, salary, contact_no and the status where Id is the primary key.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+| id |UUID| UUID |User table primary key |Unique, Not Null| Primary Key|
+| name | varchar(255) | String | User's name | Not Null | | 
+| email | varchar(255) | String | User email | Not Null || 
+| contact no | varchar(255) | String | User's contact no | | |
+| password | varchar(255) | String | User's password | Not Null | |
+| address | varchar(255) | String | User's address | | |  
+| type | Tiny int | Tiny integer | User's type | Not Null | | 
+| restaurant id | UUID | UUID | Restaurant ID |  | Foreign Key |
+| created at | DateTime | Date & Time | Created time | Not Null | |  
+| updated at | DateTime | Date & Time | Updated time | Not Null | |  
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+![DB diagram](https://github.com/hendalage/HungerMe/blob/dev/uploads/diagram.jpeg)
 
 ---
 
