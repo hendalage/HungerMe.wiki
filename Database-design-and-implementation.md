@@ -30,6 +30,7 @@ In this section you must implement:
 </ol>
 </details>
 
+![DB diagram](https://github.com/hendalage/HungerMe/blob/dev/uploads/diagram.jpeg)
 ---
 
 <details>
