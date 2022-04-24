@@ -65,7 +65,7 @@ You can get a maximum of 9 points after completing this section. More detailed e
 | contact no | varchar(255) | String | User's contact no | | |
 | password | varchar(255) | String | User's password | Not Null | |
 | address | varchar(255) | String | User's address | | |  
-| type | int2 | Tiny integer | User's type | Not Null | | 
+| type | small int | Tiny integer | User's type | Not Null | | 
 | restaurant id | UUID | UUID | Restaurant ID |  | Foreign Key |
 | created at | TimeStamp | Date & Time | Created time | Not Null | |  
 | updated at | TimeStamp | Date & Time | Updated time | Not Null | |  
@@ -88,7 +88,7 @@ You can get a maximum of 9 points after completing this section. More detailed e
 | name | varchar(255) | String | Menu name | Not Null | | 
 | description | varchar(255) | String | Menu description | | |
 | restaurant id | UUID | UUID | Restaurant ID |  | Foreign Key |
-| type | int2 | Tiny integer | User's type | Not Null | |
+| type | small int | Tiny integer | User's type | Not Null | |
 | created at | TimeStamp | Date & Time | Created time | Not Null | |  
 | updated at | TimeStamp | Date & Time | Updated time | Not Null | | 
 
@@ -101,8 +101,8 @@ You can get a maximum of 9 points after completing this section. More detailed e
 | user id | UUID | UUID | user id | Not Null | Foreign key | 
 | menu id | UUID | UUID | Menu id | Not Null | Foreign key |
 | restaurant id | UUID | UUID | Restaurant ID |  | Foreign Key |
-| total | int4 | Double | Order total |  |  |
-| status | int2 | Tiny integer | User's type | Not Null | |
+| total | int | Integer | Order total |  |  |
+| status | small int | Tiny integer | User's type | Not Null | |
 | created at | TimeStamp | Date & Time | Created time | Not Null | |  
 | updated at | TimeStamp | Date & Time | Updated time | Not Null | | 
 
@@ -114,9 +114,9 @@ You can get a maximum of 9 points after completing this section. More detailed e
 | restaurant id | UUID | UUID | Restaurant ID |  | Foreign Key |
 | name | varchar(255) | String | Employee name | Not Null | | 
 | nic | varchar(255) | String | Employee NIC |  || 
-| salary | int4 | Double | Employee Salary |  || 
+| salary | int | Double | Employee Salary |  || 
 | contact no | varchar(255) | String | Employee contact no | | |
-| status | int2 | Tiny integer | User's type | Not Null | |
+| status | small int | Tiny integer | User's type | Not Null | |
 | created at | TimeStamp | Date & Time | Created time | Not Null | |  
 | updated at | TimeStamp | Date & Time | Updated time | Not Null | | 
 
@@ -129,7 +129,7 @@ You can get a maximum of 9 points after completing this section. More detailed e
 | restaurant id | UUID | UUID | Restaurant ID |  | Foreign Key |
 | name | varchar(255) | String | Inventory name | Not Null | | 
 | description | varchar(255) | String | Inventory description | | |
-| qty | int4 | Integer | Quantity |  || 
+| qty | int | Integer | Quantity |  || 
 | created at | TimeStamp | Date & Time | Created time | Not Null | |  
 | updated at | TimeStamp | Date & Time | Updated time | Not Null | | 
 
@@ -149,7 +149,7 @@ You can get a maximum of 9 points after completing this section. More detailed e
 | updated at | TimeStamp | Date & Time | Updated time | Not Null | | 
 
 
-![DB diagram](https://github.com/hendalage/HungerMe/blob/dev/uploads/diagram.jpeg)
+![DB diagram](https://github.com/hendalage/HungerMe/blob/dev/uploads/db_diagram.png)
 
 ---
 
