@@ -89,7 +89,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| id |UUID| UUID |User table primary key |Unique, Not Null| Primary Key|
+| id |UUID| UUID |Resturant table primary key |Unique, Not Null| Primary Key|
 | name | varchar(255) | String | Restaurant name | Not Null | | 
 | contact no | varchar(255) | String | Restaurant contact no | | |
 | created at | TimeStamp | Date & Time | Created time | Not Null | |  
@@ -99,7 +99,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| id |UUID| UUID |User table primary key |Unique, Not Null| Primary Key|
+| id |UUID| UUID |Menu table primary key |Unique, Not Null| Primary Key|
 | name | varchar(255) | String | Menu name | Not Null | | 
 | description | varchar(255) | String | Menu description | | |
 | restaurant id | UUID | UUID | Restaurant ID |  | Foreign Key |
@@ -112,7 +112,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| id |UUID| UUID |User table primary key |Unique, Not Null| Primary Key|
+| id |UUID| UUID |Order table primary key |Unique, Not Null| Primary Key|
 | user id | UUID | UUID | user id | Not Null | Foreign key | 
 | menu id | UUID | UUID | Menu id | Not Null | Foreign key |
 | restaurant id | UUID | UUID | Restaurant ID |  | Foreign Key |
@@ -121,6 +121,47 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 | created at | TimeStamp | Date & Time | Created time | Not Null | |  
 | updated at | TimeStamp | Date & Time | Updated time | Not Null | | 
 
+* Employee model contain all the details of employees. It composed of the columns Id, resturant_id, name, nic, salary, contact_no and the status where Id is the primary key.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+| id |UUID| UUID |Employee table primary key |Unique, Not Null| Primary Key|
+| restaurant id | UUID | UUID | Restaurant ID |  | Foreign Key |
+| name | varchar(255) | String | Employee name | Not Null | | 
+| nic | varchar(255) | String | Employee NIC |  || 
+| salary | int4 | Double | Employee Salary |  || 
+| contact no | varchar(255) | String | Employee contact no | | |
+| status | int2 | Tiny integer | User's type | Not Null | |
+| created at | TimeStamp | Date & Time | Created time | Not Null | |  
+| updated at | TimeStamp | Date & Time | Updated time | Not Null | | 
+
+* Inventory model contain all the details of Inventories. It composed of the columns id, restuarant_id, name, description, qty, created_at and the column updated_at where id the primary key.
+
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+| id |UUID| UUID |Inventory table primary key |Unique, Not Null| Primary Key|
+| restaurant id | UUID | UUID | Restaurant ID |  | Foreign Key |
+| name | varchar(255) | String | Inventory name | Not Null | | 
+| description | varchar(255) | String | Inventory description | | |
+| qty | int4 | Integer | Quantity |  || 
+| created at | TimeStamp | Date & Time | Created time | Not Null | |  
+| updated at | TimeStamp | Date & Time | Updated time | Not Null | | 
+
+
+* Reservation model contains all the details regarding reservations. It composed of id, user_id, description, restaurant_id, date, from_time, to_time, created_at columns where id is the primary key
+
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+| id |UUID| UUID |Reservation table primary key |Unique, Not Null| Primary Key|
+| user id | UUID | UUID | user id | Not Null | Foreign key | 
+| restaurant id | UUID | UUID | Restaurant ID | Not Null | Foreign Key |
+| reservation date | date | Date | Reservation date | Not Null |  |
+| from time | time | Time | From Time | Not Null | |
+| to time | time | Time | To Time | Not Null | |
+| created at | TimeStamp | Date & Time | Created time | Not Null | |  
+| updated at | TimeStamp | Date & Time | Updated time | Not Null | | 
 
 
 ![DB diagram](https://github.com/hendalage/HungerMe/blob/dev/uploads/diagram.jpeg)
