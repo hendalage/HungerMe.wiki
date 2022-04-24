@@ -49,32 +49,15 @@ You can get a maximum of 9 points after completing this section. More detailed e
 # Database design and implementation
 
 ## Database design
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
 
 <bloquote>
-Describe your database. The documentation must include:
-<ul>
-<li>A name and a short description of each database model. Describe in one or two sentences what the model represents.</li>
-<li>An enumeration of the attributes (columns) of each model. Each attribute must include:
-	<ul>
-		<li>Its type and restrictions (values that can take)</li>
-		<li>A short description of the attribute whenever the name is not explicit enough. E.g. If you are describing the users of a "forum", it is not necessary to explain the attributes "name", "surname" or "address" </li>because their meanings are obvious.
-		<li>Characteristics of this attribute (e.g. if it is unique, if it contains default values)</li>
-	</ul>
-</li>
-<li>Connection with other models (primary keys and foreign keys)</li>
-<li>Other keys</li>
-</ul>
+Employee model contain all the details of employees. It composed of the columns Id, resturant_id, name, nic, salary, contact_no and the status where Id is the primary key.
 You can use the table skeleton provided below
 
 For this section you can use a visual tool to generate a diagram. Be sure that the digram contains all the information provided in the models. Some tools you can use include: <a href="https://dbdesigner.net">https://dbdesigner.net/</a>, <a href="https://www.lucidchart.com/pages/tour/ER_diagram_tool">https://www.lucidchart.com/pages/tour/ER_diagram_tool</a>, <a href="https://dbdiffo.com/">https://dbdiffo.com/</a>
 
 </bloquote>
 
-</details>
 
 ---
 
