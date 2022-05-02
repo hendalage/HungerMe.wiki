@@ -56,9 +56,12 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
-
+|Reservation           |api/reservation | For making table reservation |  GET, POST, PUT, DELETE   |GET, POST, PUT, DELETE            |
+|Orders                |api/oder        | For making orders            |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE             |
+|Inventory             |api/inventory   | For managing raw material inventrories  |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE  |
+|Menu                  |api/menu        | For managing menu items    |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE             |
+|Restaurant            |api/restaurant  | For managing restaurants   |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE             |
+|User                  |api/user        | For managing the users     |  GET, POST                | GET, POST,              |
 ---
 
 ## Basic implementation
