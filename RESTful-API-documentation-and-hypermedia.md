@@ -62,7 +62,8 @@ Include a state diagram of your application, in which each resource is a state. 
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2: *Draw here your state machine diagram*<br>
+<img src="uploads/state_diagram.png"></img>
 
 ---
 
