@@ -158,7 +158,60 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *Write your text here*<br>
+**Addressability**- Each resource in the API can be addressed through a unique identifier.For an example oder resource have and end point to get the lists of oders in a specific restaurant by giving a unique restaurant_id.http://127.0.0.1:5000/order/list/3a9e5c1a-acdb-450c-a85d-dfcaface1976 and 
+http://127.0.0.1:5000/order/list/http://127.0.0.1:5000/order/list/3a9e5c1a-acdb-450c-a85d-dfcaface1977 will give two different lists.
+All the resources are addressible though unique identifiers to achieve different tasks.
+
+1. Reservation- using a unique code API provide the ability to get all the items ina reservation, Add, update,delete and get resevation. 
+   get items = api/reservation/list/user_id 
+   add resevation = api/reservation/user_id1
+   delete resevation = api/reservation/user_id4 
+   update resevation= api/reservation/update/user_id5
+
+2. Order- using a unique code API provide the ability to Add, update,delete and get oder details. 
+   get order = api/order/order_id
+   delete order = api/order/order_id 
+   update order= api/order/update/order_id
+
+3. Inventory- using a unique code API provide the ability to update,delete and get inventory details. 
+   get inventory = api/inventory/inventory_id
+   delete inventory = api/inventory/inventory_id 
+   update inventory = api/inventory/update/inventory_id
+
+4. Restaurant- using a unique code API provide the ability to update,delete and get restaurant details. 
+   get restaurant = api/restaurant/restaurant_id
+   delete restaurant = api/restaurant/restaurant_id 
+   update restaurant = api/restaurant/update/restaurant_id
+
+5. Menu- using a unique code API provide the ability to update,delete and get menu details. 
+   get menu = api/menu/menu_id
+   delete menu = api/menu/menu_id 
+   update menu = api/menu/update/menu_id <br>
+
+**unifrom interface**- Here we have to follow HTTP methods for actions and follow HTTP standards for 
+the implementation of those actions. Here we ahve used HTTP protocol methods GET, POST
+PUT, DELETE
+
+1.GET will return the resource representation
+
+OderCollection has a GET method that will return oder lists of a resturant
+OderItem has a GET method that will return details of a specific oder with the oder_id given in the URI
+
+2.PUT will change the state of a resource 
+
+OderItem resource has a PUT method that will edit the oder provided with the URI parameter
+
+3.POST will use to create resources 
+
+OderItem resource has a POST method that will add a new oder
+
+4. DELETE will remove a resource from the server
+
+OderItem resource has a DELETE method that will delete a oder mentioned in the URI parameter
+
+Similar to the order resource all the other resources have there own GET, PUT, DELETE, POST methods implemeneted.
+
 
 ---
 
