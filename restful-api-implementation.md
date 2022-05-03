@@ -357,8 +357,7 @@ We use JWT token based authentication to authenticate users when logged in.
 |:------: |:----------:|
 |implementation|Ashan Chameera|
 |implementation|Chathushaka Hendalage | 
-|implementation|Piushana Abeygunawardena| 
-|implementation|Piushana Abeygunawardena| 
+|implementation|Piushana Abeygunawardena|  
 |implementation|Nisita Weerasinghe| 
   
 
