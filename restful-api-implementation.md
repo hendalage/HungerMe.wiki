@@ -310,6 +310,41 @@ schema = {
 
 </details>
 
+
+**Menu JSON schema**
+
+Menu JSON schema validation is performed on POST and PUT operations
+
+"name","restaurant_id" are required attributes
+optional attributes are allowed null values
+
+<details>
+<summary>
+schema 
+</summary>
+<code style="display: block">
+schema = {
+            "type": "object",
+            "required": ["name", "restaurant_id"]
+        }
+        props = schema["properties"] = {}
+        props["name"] = {
+            "description": "Menu name",
+            "type": "string"
+        }
+        props["description"] = {
+            "description": "Menu description",
+            "type": "string"
+        }
+        props["restaurant_id"] = {
+            "description": "Restaurant id",
+            "type": "string"
+        }
+</code>
+
+</details>
+
+
 **Reservation JSON schema**
 
 Reservation JSON schema validation is performed on POST and PUT operations
