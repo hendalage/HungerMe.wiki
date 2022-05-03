@@ -56,12 +56,18 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Reservation           |api/reservation | For making table reservation |  GET, POST, PUT, DELETE   |GET, POST, PUT, DELETE            |
-|Orders                |api/oder        | For making orders            |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE             |
-|Inventory             |api/inventory   | For managing raw material inventrories  |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE  |
-|Menu                  |api/menu        | For managing menu items    |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE             |
-|Restaurant            |api/restaurant  | For managing restaurants   |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE             |
-|User                  |api/user        | For managing the users     |  GET, POST                | GET, POST,              |
+|Reservation Item|/api/reservation/new<br>/api/reservation/update/{string:reservation_id}<br>/api/reservation/get/{string:reservation_id}<br>/api/reservation/delete/{string:reservation_id}|For making table reservation|GET, POST, PUT, DELETE|GET, POST, PUT, DELETE|
+|Reservation Collection|/api/reservation/list/{uuid:restaurant_id}| For making table reservation |  GET, POST, PUT, DELETE   |GET, POST, PUT, DELETE|
+|Orders Item | /api/order/new<br>/api/order/update/{string:order_id}<br>/api/order/get/{string:order_id}<br>/api/order/delete/{string:order_id} | For making orders            |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE             |
+|Orders Collection | /api/oder/list/{uuid:restaurant_id}   | For making orders            |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE             |
+|Inventory Item | /api/inventory/new<br>/api/inventory/update/{string:inventory_id}<br>/api/inventory/get/{string:inventory_id}<br>/api/inventory/delete/{string:inventory_id}   | For managing raw material inventrories  |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE  |
+|Inventory Collection | /api/inventory/list/{uuid:restaurant_id}   | For managing raw material inventrories  |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE  |
+|Menu Item |/api/menu/new<br>/api/menu/update/{string:menu_id}<br>/api/menu/get/{string:menu_id}<br>/api/menu/delete/{string:menu_id} | For managing menu items    |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE             |
+|Menu Collection |/api/menu | For managing menu items |  GET, POST, PUT, DELETE | GET, POST, PUT, DELETE |
+|Restaurant Item |/api/restaurant/new<br>/api/restaurant/update/{string:restaurant_id}<br>/api/restaurant/get/{string:restaurant_id}<br>/api/restaurant/delete/{string:restaurant_id}  | For managing restaurants   |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE |
+|Restaurant Collection |/api/restaurant  | For managing restaurants   |  GET, POST, PUT, DELETE   | GET, POST, PUT, DELETE             |
+|User Collection |/api/user | For managing the users     |  GET, POST                | GET, POST              |
+|Login Collection|/api/login | For managing the users     |  GET, POST                | GET, POST              |
 ---
 
 ## Basic implementation
