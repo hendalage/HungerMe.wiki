@@ -193,24 +193,27 @@ All the resources are addressible though unique identifiers to achieve different
 the implementation of those actions. Here we ahve used HTTP protocol methods GET, POST
 PUT, DELETE
 
-1.GET will return the resource representation
+1. GET will return the resource representation
 
-OderCollection has a GET method that will return oder lists of a resturant
-OderItem has a GET method that will return details of a specific oder with the oder_id given in the URI
+   OderCollection has a GET method that will return oder lists of a resturant
+   OderItem has a GET method that will return details of a specific oder with the oder_id given in the URI
 
-2.PUT will change the state of a resource 
+2. PUT will change the state of a resource 
 
-OderItem resource has a PUT method that will edit the oder provided with the URI parameter
+   OderItem resource has a PUT method that will edit the oder provided with the URI parameter
 
-3.POST will use to create resources 
+3. POST will use to create resources 
 
-OderItem resource has a POST method that will add a new oder
+   OderItem resource has a POST method that will add a new oder
 
 4. DELETE will remove a resource from the server
 
-OderItem resource has a DELETE method that will delete a oder mentioned in the URI parameter
+   OderItem resource has a DELETE method that will delete a oder mentioned in the URI parameter
+   Similar to the order resource all the other resources have there own GET, PUT, DELETE, POST methods implemeneted.
 
-Similar to the order resource all the other resources have there own GET, PUT, DELETE, POST methods implemeneted.
+**Statelessness**-This principle states that client session data should not be stored on the server-side. To track the user logins we are using API tokens. A JWT token is generated when the user logs in. User can use this generated token to communicate with the API. The token should be passed inside the request header. 
+
+
 
 
 ---
