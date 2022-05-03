@@ -341,16 +341,23 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *Write your text here*<br>
+There are two types of users currently in the system. Admins and Employees
+
+Admins have the privilege to perform GET,PUT,POST,DELETE operations on all the resources
+
+Employees only have the ability to GET,PUT operations to their own resources Ex: update their information.
+We use JWT token based authentication to authenticate users when logged in. 
+
 
 ---
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|**Task** | **Student**|
+|:------: |:----------:|
+|implementation|Ashan Chameera|
+|implementation|Chathushaka Hendalage | 
+|implementation|Piushana Abeygunawardena| 
+ 
 
 
