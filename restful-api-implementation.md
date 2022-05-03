@@ -271,7 +271,7 @@ Write a short description of your JSON schemas, including key decision making fo
 :pencil2: *Write your text here*<br>
 **Order JSON schema**
 
-Order JASON schema validation is performed on POST and PUT operations
+Order JSON schema validation is performed on POST and PUT operations
 
 "user_id","restaurant_id" are required attributes
 optional attributes are allowed null values
@@ -310,36 +310,72 @@ schema = {
 
 </details>
 
+**Reservation JSON schema**
 
+Reservation JSON schema validation is performed on POST and PUT operations
+
+"user_id","restaurant_id" are required attributes
+optional attributes are allowed null values
+
+<details>
 <summary>
-` schema = {
+schema 
+</summary>
+<code style="display: block">
+schema = {
             "type": "object",
             "required": ["user_id", "restaurant_id"]
         }
         props = schema["properties"] = {}
         props["user_id"] = {
-            "description": "User_id",
+            "description": "Reserved user",
+            "type": "string"
+        }
+        props["description"] = {
+            "description": "Item description",
             "type": "string"
         }
         props["restaurant_id"] = {
             "description": "Restaurant id",
             "type": "string"
         }
-        props["menu_id"] = {
-            "description": "Menu id",
+</code>
+
+</details>
+
+
+**Inventory JSON schema**
+
+Inventory JSON schema validation is performed on POST and PUT operations
+
+"name","restaurant_id" are required attributes
+optional attributes are allowed null values
+
+<details>
+<summary>
+schema 
+</summary>
+<code style="display: block">
+schema = {
+            "type": "object",
+            "required": ["name", "restaurant_id"]
+        }
+        props = schema["properties"] = {}
+        props["name"] = {
+            "description": "Item name",
             "type": "string"
         }
-        props["qty"] = {
-            "description": "Quantity",
-            "type": "number"
+        props["description"] = {
+            "description": "Item description",
+            "type": "string"
         }
-        props["status"] = {
-            "description": "order status",
-            "type": "number"
-        }`
-</summary>
+        props["restaurant_id"] = {
+            "description": "Restaurant id",
+            "type": "string"
+        }
+</code>
 
-
+</details>
 
 
 
