@@ -268,7 +268,46 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *Write your text here*<br>
+**Order JSON schema**
+
+Order JASON schema validation is performed on POST and PUT operations
+
+"user_id","restaurant_id" are required attributes
+
+optional attributes are allowed null values
+<summary>
+` schema = {
+            "type": "object",
+            "required": ["user_id", "restaurant_id"]
+        }
+        props = schema["properties"] = {}
+        props["user_id"] = {
+            "description": "User_id",
+            "type": "string"
+        }
+        props["restaurant_id"] = {
+            "description": "Restaurant id",
+            "type": "string"
+        }
+        props["menu_id"] = {
+            "description": "Menu id",
+            "type": "string"
+        }
+        props["qty"] = {
+            "description": "Quantity",
+            "type": "number"
+        }
+        props["status"] = {
+            "description": "order status",
+            "type": "number"
+        }`
+</summary>
+
+
+
+
+
 
 ---
 
