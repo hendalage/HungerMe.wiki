@@ -100,6 +100,9 @@ For all resources you must cover:
 
 :pencil2: <strong>Put the link to your API documentation here</strong>
 
+API Documentation - Swagger link http://127.0.0.1:5000/apidocs/
+
+Run the project as mentioned in the Readme file and go to the above link
 
 ---
 
