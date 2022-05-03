@@ -243,8 +243,16 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *Write your text here*<br>
 
+|  Parameter           | Explanation  | Example              | Converter            | Converts to |
+|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
+|{user_id}       | id of a user          |  2e811150-31fc-47fe-9b5c-cc3ad4a8d590    |UserConverter|User Object by finding the DB record by id and deserializing. Returns 404 Error if no User is found           |
+|{Menu_id}       | id of a given menu    |  2a31bf85-e61d-4fd0-8bfa-b676bc14fe50    |MenuConverter|Menu Object by finding the DB record by id and deserializing. Returns 404 Error if no Menu is found                   |
+|{Reservation_id |  id of a reservation  |  49b9deb3-0258-405f-ac0f-6382a7994664    |ReservationConverter|Reservation Object by finding the DB record by id and deserializing. Returns 404 Error if no Reservation is found              |
+|{Order_id}      | id of a order         |  2a911d1c-23e8-421b-be71-86ad6a62b607    |OrderConverter|Order Object by finding the DB record by id and deserializing. Returns 404 Error if no Order is found                   |
+|{Restaurant_id} |  id of a restaurant   |  3a9e5c1a-acdb-450c-a85d-dfcaface1976    |RestaurantConverter|Restaurant Object by finding the DB record by id and deserializing. Returns 404 Error if no Restaurant is found              |
+|{Inventory_id}  | id of an inventory    |  3dd460f0-a412-45d6-897d-06fa57f2327d    |InventoryConverter|Inventory Object by finding the DB record by id and deserializing. Returns 404 Error if no Inventory is found                |
 ---
 
 ### Schema Validation
