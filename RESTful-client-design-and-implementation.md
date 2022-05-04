@@ -112,7 +112,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 </bloquote>
 
 </details>
-
+<img src="https://raw.githubusercontent.com/hendalage/HungerMe/dev-cha/uploads/Navigation.png">
 ---
 
 :pencil2: *Add your diagrams here*
