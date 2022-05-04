@@ -56,15 +56,15 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Reservation Item|/api/reservation/update/{string:id}|Functions relating to table reservations |GET, PUT, DELETE|GET, PUT, DELETE|
+|Reservation Item|/api/reservation/update/{uuid:id}|Functions relating to table reservations |GET, PUT, DELETE|GET, PUT, DELETE|
 |Reservation Collection|/api/reservation/list/{uuid:id}| Functions relating to table reservations |  GET, POST |GET, POST |
-|Orders Item | /api/order/{string:order_id}| Functions relating to order creation |  GET, PUT, DELETE   | GET, PUT, DELETE |
+|Orders Item | /api/order/{uuid:order_id}| Functions relating to order creation |  GET, PUT, DELETE   | GET, PUT, DELETE |
 |Orders Collection | /api/oder/list/{uuid:restaurant_id}   | Functions relating to order creation|  GET, POST | GET, POST|
-|Inventory Item | /api/inventory/{string:inventory_id}| For managing inventory  |  GET, PUT, DELETE   | GET, PUT, DELETE  |
+|Inventory Item | /api/inventory/{uuid:inventory_id}| For managing inventory  |  GET, PUT, DELETE   | GET, PUT, DELETE  |
 |Inventory Collection | /api/inventory/list/{uuid:restaurant_id}   | For managing inventory  |  GET, POST | GET, POST |
-|Menu Item |/api/menu/{string:menu_id} | For managing menu items    |  GET, PUT, DELETE   | GET, PUT, DELETE |
+|Menu Item |/api/menu/{uuid:menu_id} | For managing menu items    |  GET, PUT, DELETE   | GET, PUT, DELETE |
 |Menu Collection |/api/menu/list | For managing menu items |  GET, POST | GET, POST |
-|Restaurant Item |/api/restaurant/{string:restaurant_id} | For managing restaurants   |  GET, PUT, DELETE   | GET, PUT, DELETE |
+|Restaurant Item |/api/restaurant/{uuid:restaurant_id} | For managing restaurants   |  GET, PUT, DELETE   | GET, PUT, DELETE |
 |Restaurant Collection |/api/restaurant/list  | For managing restaurants   |  GET, POST | GET, POST |
 |User Collection |/api/user | For managing the users     |  GET, POST                | GET, POST              |
 |Login Collection|/api/login | For user authentication    |  GET, POST                | GET, POST              |
