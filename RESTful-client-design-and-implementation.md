@@ -42,6 +42,8 @@ You can get a maximum of 25 points after completing this section for your client
 
 ## Client application description
 ### Overview
+Front end consist of client application and this client application uses the API calls to access the backend application and the database.
+So in our system front end serves as the client and the backend application as the server. Front end server render the website for the user (server-side rendering) and the services of the backend application is called from the front end. Also the user data is enterd to the system through the front end. Front end of our system comprises of a GUI and a text user interface to insert user data to the system. It was implemented in vue js which is a javascript framework.
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
