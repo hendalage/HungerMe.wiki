@@ -61,7 +61,7 @@ Include a state diagram of your application, in which each resource is a state. 
 ---
 
 :pencil2: *Draw here your state machine diagram*<br>
-<img src="https://raw.githubusercontent.com/hendalage/HungerMe/dev/uploads/state.png"></img>
+<img src="https://raw.githubusercontent.com/hendalage/HungerMe/master/uploads/StateDiagram.jpg"></img>
 
 ---
 
