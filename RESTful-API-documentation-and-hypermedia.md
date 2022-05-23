@@ -60,7 +60,7 @@ Include a state diagram of your application, in which each resource is a state. 
 
 ---
 
-:pencil2: *Draw here your state machine diagram*<br>
+:pencil2: *This is a Work In Progress. This should be drawn using Draw.io*<br>
 <img src="https://raw.githubusercontent.com/hendalage/HungerMe/master/uploads/StateDiagram.jpg"></img>
 
 ---
