@@ -96,7 +96,9 @@ Draw a diagram of the client layout. Students can use any software they want to 
 </details>
 
 ---
-<img src="https://raw.githubusercontent.com/hendalage/HungerMe/dev-cha/uploads/Navigation.png">
+<img src="https://raw.githubusercontent.com/hendalage/HungerMe/master/uploads/Login.jpg">
+<img src="https://raw.githubusercontent.com/hendalage/HungerMe/master/uploads/Login.jpg">
+<img src="https://raw.githubusercontent.com/hendalage/HungerMe/master/uploads/Login.jpg">
 :pencil2: *Add your diagrams here*
 
 ---
